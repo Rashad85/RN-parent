@@ -1,0 +1,63 @@
+
+:root{
+  --wine:#74182d;--wine2:#4b0e20;--ink:#172033;--muted:#6f7886;
+  --bg:#f3f5f8;--card:#fff;--line:#e4e7ec;--green:#18865c;--amber:#ad6b00;--red:#bb2d3b;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+button,input{font:inherit}
+button{cursor:pointer}
+.shell{min-height:100vh;padding-bottom:28px}
+.topbar{position:sticky;top:0;z-index:20;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;background:linear-gradient(135deg,var(--wine2),var(--wine));color:#fff;box-shadow:0 8px 22px #45101d33}
+.brand{display:flex;align-items:center;gap:11px}
+.logo{width:46px;height:46px;border-radius:14px;background:#fff;color:var(--wine);display:grid;place-items:center;font-weight:900;font-size:18px}
+.brand small{display:block;opacity:.78;letter-spacing:1px;font-weight:700}
+.brand h1{font-size:19px;margin:2px 0 0}
+.main{width:min(720px,100%);margin:auto;padding:18px 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 28px #24334b0e;padding:18px}
+.login-card{margin-top:28px}
+.login-card h2{font-size:25px;margin:0 0 7px}
+.note{color:var(--muted);line-height:1.5}
+.field{margin-top:14px}
+.field label{display:block;font-size:13px;font-weight:800;margin-bottom:6px}
+.field input{width:100%;border:1px solid #d8dde5;border-radius:12px;padding:13px 14px;outline:none;background:#fff}
+.field input:focus{border-color:var(--wine);box-shadow:0 0 0 3px #74182d16}
+.primary{width:100%;border:0;border-radius:12px;padding:14px;background:var(--wine);color:white;font-weight:800;margin-top:16px}
+.secondary{border:1px solid #d7dce4;border-radius:11px;padding:10px 13px;background:white;font-weight:700;color:var(--ink)}
+.status{margin-top:12px;padding:11px 12px;border-radius:11px;background:#f5f6f8;color:#586270;font-size:14px}
+.status.bad{background:#fff0f1;color:var(--red)}
+.status.good{background:#ebf8f2;color:var(--green)}
+.student-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.student-head h2{margin:0 0 4px;font-size:23px}
+.group-pill{display:inline-flex;padding:6px 9px;border-radius:99px;background:#f5e8ec;color:var(--wine);font-weight:800;font-size:12px}
+.logout{border:0;background:#ffffff20;color:white;border-radius:10px;padding:8px 10px;font-weight:700}
+.hero-score{margin-top:16px;background:linear-gradient(135deg,#fff,#f8edf1);border:1px solid #ecd7de;border-radius:18px;padding:18px}
+.hero-score .label{color:var(--muted);font-size:13px;font-weight:800}
+.hero-score .value{display:flex;align-items:end;gap:8px;margin-top:4px}
+.hero-score b{font-size:48px;line-height:1;color:var(--wine)}
+.hero-score span{font-weight:800;color:var(--wine);margin-bottom:5px}
+.progress{height:11px;border-radius:99px;background:#eadde2;overflow:hidden;margin-top:12px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--wine2),var(--wine));border-radius:99px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.metric{padding:15px}
+.metric small{color:var(--muted);font-weight:700}
+.metric b{display:block;font-size:27px;margin-top:5px}
+.metric .green{color:var(--green)}.metric .amber{color:var(--amber)}.metric .red{color:var(--red)}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin:21px 2px 10px}
+.section-title h3{margin:0;font-size:17px}
+.exam{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.exam:last-child{border-bottom:0}
+.exam h4{margin:0 0 4px;font-size:15px}
+.exam p{margin:0;color:var(--muted);font-size:13px}
+.score-badge{min-width:58px;text-align:center;padding:9px;border-radius:12px;background:#f4e8ec;color:var(--wine);font-weight:900}
+.readiness-row{margin-top:12px}
+.readiness-row header{display:flex;justify-content:space-between;font-size:13px;font-weight:800;margin-bottom:6px}
+.mini-progress{height:8px;border-radius:99px;background:#e9ecf1;overflow:hidden}
+.mini-progress i{display:block;height:100%;background:var(--wine)}
+.teacher-note{line-height:1.55;border-left:4px solid var(--wine);background:#fbf5f7;padding:13px 14px;border-radius:0 12px 12px 0}
+.install-hint{font-size:12px;color:var(--muted);text-align:center;margin-top:18px}
+.loading{min-height:60vh;display:grid;place-items:center;color:var(--wine);font-weight:800}
+@media(max-width:430px){
+  .main{padding:14px 11px}.card{padding:15px}.grid{gap:9px}.metric{padding:13px}
+  .hero-score b{font-size:43px}
+}
